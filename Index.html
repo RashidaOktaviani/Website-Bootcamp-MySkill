@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>        <!-- Pembangunan judul saja pada website, pengaturan tulisan nama ukuran--->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>   <!-- Semua isi website akan ditampilkan pada isi body website apa aja nnti yg ditampilkan disini -->
+
+    <!-- Pembangunan Header website -->
+    <header>
+        <div class="container">
+            <h1>My Portfolio</h1>
+
+            <nav>
+                <a href="#about">About</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- About -->
+    <section id="about" class="container about">
+
+        <div class="about-text">
+            <h2>About Me</h2> <!--Menunjukkan pada sesi ini ada heading level dua karena berada di bawahnya h1-->
+
+            <p>      <!--tag p digunakan untuk memberi penjelasan paragraf isinya apa-->
+                Rashida Praditha Oktaviani lahir di Malang pada 14 Oktober 2003. Penulis menyelesaikan pendidikan di SD Laboratorium Universitas Malang (2016), SMP Negeri 10 Malang, dan SMA Negeri 10 Malang. Selama bersekolah, penulis aktif dalam organisasi jurnalis dan mading di SMP serta menjabat sebagai sekretaris English Study Club di SMA.
+                Pada tahun 2022, penulis diterima melalui jalur SNMPTN di Program Studi Teknologi Industri Pertanian, Fakultas Teknologi Pertanian, Universitas Brawijaya. Selama perkuliahan, penulis aktif di Agritech Research Club Divisi Informasi dan Komunikasi (2023), menjadi panitia Kelas Design 2023, finalis Science League 2023, serta divisi 
+                Hubungan Masyarakat Annual Book 2023. Penulis juga mengikuti lomba penulisan cerpen Universitas Bakrie dan dipercaya menjadi asisten praktikum Biologi Umum (2023), Kerja dan Ergonomi (2024 dan 2025), serta Perencanaan Produksi dan Pengendalian Persediaan (2025 dan 2026).
+            </p>
+        </div>
+
+        <div class="about-image">  <!--Membungkus memasukkan gambar profil-->
+            <img src="Images/Profile.jpg.jpeg" alt="Profile Photo">  <!--Untuk mengatur lokasi gambar-->
+        </div>                                        
+
+    </section>  
+
+    <!-- Projects -->
+    <section id="projects" class="container">
+
+        <h2>My Projects</h2>  <!--Ini adalah sub bab baru namanya Projects-->
+
+        <div class="project">   <!--Sebelum nulis setiap sub bab atau project diawali dengan div class-->
+            <h3>Kelas Desain ARSC 2023</h3>
+            <p>Berkolaborasi dalam tim yang terdiri dari tiga mahasiswa pada divisi acara yang bertanggung jawab atas perencanaan, penyusunan jadwal, dan pelaksanaan kelas desain menggunakan Adobe Photoshop dengan memanfaatkan fitur Adobe AI untuk membantu visualisasi gambar.</p>   <!--Isi paragrafnya tentang apa-->
+        </div>
+
+        <div class="project">   <!--Jangan lupa diawali dengan div-->
+            <h3>Annual Book ARSC</h3>   <!--header berikutnya sub babnya apa-->
+            <p>Berkolaborasi dalam tim beranggotakan lima orang untuk menyusun buku tahunan organisasi dengan mengumpulkan data, biodata, dan prestasi akademik sekitar 50 anggota serta alumni ARSC FTP Universitas Brawijaya. Bertanggung jawab dalam komunikasi dengan anggota dan alumni, serta membantu mendesain buku tahunan menggunakan Canva.</p>
+        </div>
+
+        <div class="project">
+            <h3>Pengembangkan Soyghurdo (Science League 2023) </h3>
+            <p>Melakukan penelitian mengenai pengembangan soyghurdo, sebuah yoghurt berbasis kacang kedelai dengan enkapsulasi asam folat dan zat besi dari apulkat sebagai upaya pencegahan anemia pada ibu hamil.</p>
+        </div>
+
+        <div class="project">
+            <h3>Sosialisasi Pengendalan Dasar Wirausaha Produk Permen Jelly Olahan Jagung Kepada Karang Taruna Desa Pucanglaban </h3>
+            <p>Sebagai salah satu syarat kelulusanm, program KKN di desa Pucanglaban, kabupaten Tulungaggung. Saya menerapkan ilmu pengetahuan dasar dalam prinsip industri dan membaginya kepada karang taruna desa Pucanglaban agar ilmu dan prinsip dasar untuk membuka sebuah usaha bisa dilakukan oleh siapa saja untuk melewati kondisi perekonomian masa kini</p>
+        </div>
+        
+
+        <div class="project">
+            <h3>Sanitasi Standar Operasional Prosedur (SSOP) pada Proses Produksi di PT Japfa Comfeed Indonesia Tbk, Unit Buduran, Sidoarjo, Jawa Timur</h3>
+            <p>Pada praktek kerja lapang saya menganalisis semua pilar sebuah industri meliputi bahan baku, struktur organisasi, tenaga kerja, tata letak fasilitas, mesin dan peralatan, proses produksi, pengendalian mutu, K3 serta sanitasi standar operasional prosedur pada proses produksi pakan ternak di PT Japfa Comfeed.</p>
+        </div>
+
+        <div class="project">
+            <h3>Pengendalian Persediaan Bahan Baku dalam Produksi Melting Sus Kering dengan Pendekatan Simulasi Monte Carlo (Studi Kasus UMKM Clemat Clemut)</h3>
+            <p>Penerapan simulasi Monte Carlo yang dibangun menggunakan bahasa Python melalui software PyCharm untuk memodelkan sistem pengendalian Persediaan bahan baku yang diterapkan pada UMKM. Proses pengembangan ini meliputi EDA untuk cleansing data, pengujian uji chi-square, pembangunan model dan grid search untuk menentuka reorder point optimal.</p>
+        </div>
+
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="container">    <!--buat selection baru atau bagian web yang baru -->
+
+        <h2>Contact Me</h2>    <!--Karena ini bagian web baru habis selection harus keterangan heading -->
+
+        <p>  <!--Penjelasan paragrafnya-->
+            Feel free to reach out to me via email at
+            <a href="mailto:youremail@example.com">
+                rashidaoktaviani@gmail.com
+            </a>   <!--Tag email-->
+        </p>
+
+    </section>
+
+    <!-- Footer -->   
+    <footer>
+        <p>© 2024 My Portfolio. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>
